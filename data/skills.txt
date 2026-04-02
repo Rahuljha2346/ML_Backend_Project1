@@ -1,0 +1,15 @@
+
+python
+fastapi
+machine learning
+deep learning
+nlp
+sql
+data analysis
+tensorflow
+pytorch
+docker
+kubernetes
+aws
+java
+c++
